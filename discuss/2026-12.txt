@@ -1,0 +1,18 @@
+Date and Time: 2026-12-15 12:30p ET
+
+How to convey automation with the right amount of technical depth. Complexity can be overwhelming
+* “Policy” docs are expressions of intent
+* VPs and directors ask for diagrams...
+** Quality views. Colin Breck, articles & talks from Google.
+** https://wiki.dbbs.co/visualize-system-quality.html
+* Really hard to change culture, so avoid that work, stay below the radar and change what you have ability to change
+
+Shadow Ops
+* When the CI/CD pipeline has too much gatekeeping or complexity, teams will build their own operations to avoid the paved path
+
+LLMs and are we getting the value we need from the tokens we’re spending?
+* Elephant Goldfish model (from Google) https://egm.dev/
+** An Elephant remembers everything
+** A Goldfish remembers nothing
+* Most important thing for agents to be successful is the clarity of the ticket.
+** This is the re-learning waterfall engineering process model
